@@ -51,7 +51,7 @@
     } catch (e) {}
     if (!url) {
       document.getElementById('none').hidden = false;
-    } else if (/(^|\.)credit365\.kz$/i.test(url.hostname)) {
+    } else if (/(^|\.)(credit365|c365)\.kz$/i.test(url.hostname)) {
       location.replace(url.href);
     } else {
       document.getElementById('host').textContent = url.hostname;
